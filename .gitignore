@@ -1,0 +1,39 @@
+# Python compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+.venv/
+.env/
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+media/
+staticfiles/
+static_root/
+
+# Environment variables
+*.env
+
+# IDE and editor folders
+.vscode/
+.idea/
+*.swp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Migrations cache (optional)
+*/migrations/__pycache__/
+*/migrations/*.pyc
+
+# PyCharm project settings
+*.iml
+*.ipr
+*.iws
